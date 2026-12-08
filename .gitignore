@@ -1,0 +1,21 @@
+# Visual Studio and local settings
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.cache
+# Generated output
+[Bb]in/
+[Oo]bj/
+artifacts/
+*.pdb
+*.cache
+*.log
+# Local secrets and operating-system files
+.env
+.env.*
+!.env.example
+Thumbs.db
+Desktop.ini
+.DS_Store
